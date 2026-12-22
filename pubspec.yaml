@@ -1,4 +1,4 @@
-name: thermal_pdf_printer
+name: thermal_x
 description: Aplikasi Android cetak PDF resi toko online ke printer thermal 80mm via Bluetooth.
 publish_to: 'none'
 version: 1.0.0+1
